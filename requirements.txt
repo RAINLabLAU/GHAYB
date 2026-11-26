@@ -1,0 +1,7 @@
+# API evaluation (evaluate_api.py), judging (judge.py) and summarize.py
+pandas>=2.2
+openai>=1.40
+instructor>=1.4
+pydantic>=2.6
+python-dotenv>=1.0
+tqdm>=4.66

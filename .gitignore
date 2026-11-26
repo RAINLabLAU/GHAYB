@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Generated outputs
+results/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
